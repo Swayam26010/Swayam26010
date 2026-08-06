@@ -19,13 +19,21 @@ I am a Linux System Administrator with hands-on experience provisioning and mana
  🛠 Tech Stack
 
 Operating Systems: Linux (RHEL, Ubuntu)
+
 Cloud Platforms: AWS, Microsoft Azure
+
 Automation: Red Hat Ansible Automation Platform (AAP), Ansible, Shell Scripting (Bash), Python
+
 Containers & Orchestration: Docker, Kubernetes, Helm
+
 Infrastructure as Code: Terraform
+
 CI/CD: Jenkins, GitHub Actions
+
 Version Control: Git, GitHub
+
 Networking: SSH, DNS, TCP/IP, HTTP/HTTPS, Nginx
+
 Monitoring: Splunk
 
 
