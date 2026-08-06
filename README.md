@@ -1,14 +1,13 @@
-```md
-# Hi, I'm Swayam Bhajan 👋
 
-### Linux System Administrator | DevOps Engineer
+ Hi, I'm Swayam Bhajan 👋
+
+ Linux System Administrator | DevOps Engineer
 📍 Hyderabad, India
 
 I am a Linux System Administrator with hands-on experience provisioning and managing enterprise Linux (RHEL) servers across AWS and Azure environments. Passionate about cloud infrastructure, automation, and building reliable, secure, and scalable systems.
 
----
 
-## 🚀 Professional Experience
+ 🚀 Professional Experience
 
 - Provisioned and managed **75+ enterprise Linux (RHEL) servers** on AWS and Azure.
 - Automated server provisioning and software deployment using **Red Hat Ansible Automation Platform (AAP)**.
@@ -16,31 +15,21 @@ I am a Linux System Administrator with hands-on experience provisioning and mana
 - Provisioned AWS infrastructure including **EC2, EBS, IAM, Security Groups**, and managed infrastructure requests through **ServiceNow**.
 - Collaborated with infrastructure, cybersecurity, and automation teams to maintain secure production environments.
 
----
 
-## 🛠 Tech Stack
+ 🛠 Tech Stack
 
-**Operating Systems:** Linux (RHEL, Ubuntu)
+Operating Systems: Linux (RHEL, Ubuntu)
+Cloud Platforms: AWS, Microsoft Azure
+Automation: Red Hat Ansible Automation Platform (AAP), Ansible, Shell Scripting (Bash), Python
+Containers & Orchestration: Docker, Kubernetes, Helm
+Infrastructure as Code: Terraform
+CI/CD: Jenkins, GitHub Actions
+Version Control: Git, GitHub
+Networking: SSH, DNS, TCP/IP, HTTP/HTTPS, Nginx
+Monitoring: Splunk
 
-**Cloud Platforms:** AWS, Microsoft Azure
 
-**Automation:** Red Hat Ansible Automation Platform (AAP), Ansible, Shell Scripting (Bash), Python
-
-**Containers & Orchestration:** Docker, Kubernetes, Helm
-
-**Infrastructure as Code:** Terraform
-
-**CI/CD:** Jenkins, GitHub Actions
-
-**Version Control:** Git, GitHub
-
-**Networking:** SSH, DNS, TCP/IP, HTTP/HTTPS, Nginx
-
-**Monitoring:** Splunk
-
----
-
-## 📌 Featured Projects
+ 📌 Featured Projects
 
 - 🚀 End-to-End CI/CD Pipeline using Jenkins, Docker & Kubernetes *(Coming Soon)*
 - ☁️ AWS Infrastructure Provisioning using Terraform *(Coming Soon)*
@@ -49,7 +38,7 @@ I am a Linux System Administrator with hands-on experience provisioning and mana
 
 ---
 
-## 🌱 Currently Learning
+ 🌱 Currently Learning
 
 - Docker
 - Kubernetes
