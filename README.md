@@ -1,72 +1,71 @@
+```md
 # Hi, I'm Swayam Bhajan 👋
 
-💼 Full-Stack Engineer  
-📍 Hyderabad, India  
+### Linux System Administrator | DevOps Engineer
+📍 Hyderabad, India
 
-I build scalable, high-performance web applications with a strong foundation in Data Structures & Algorithms.  
-Focused on API architecture, database optimization, and writing clean, maintainable code.
+I am a Linux System Administrator with hands-on experience provisioning and managing enterprise Linux (RHEL) servers across AWS and Azure environments. Passionate about cloud infrastructure, automation, and building reliable, secure, and scalable systems.
 
 ---
 
 ## 🚀 Professional Experience
 
-- 1+ year building production-grade applications
-- Designed & optimized 15+ REST APIs
-- Reduced API response times by 25% through query tuning & middleware improvements
-- Improved database performance by 35% using indexing & schema optimization
-- Built reusable React components improving development efficiency
+- Provisioned and managed **75+ enterprise Linux (RHEL) servers** on AWS and Azure.
+- Automated server provisioning and software deployment using **Red Hat Ansible Automation Platform (AAP)**.
+- Performed Linux administration including **patch management, production support, filesystem management, and LVM administration**.
+- Provisioned AWS infrastructure including **EC2, EBS, IAM, Security Groups**, and managed infrastructure requests through **ServiceNow**.
+- Collaborated with infrastructure, cybersecurity, and automation teams to maintain secure production environments.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages:** JavaScript, Python  
-**Frontend:** React, HTML5, CSS3  
-**Backend:** Node.js, Express.js  
-**Databases:** PostgreSQL, MySQL  
-**Cloud:** AWS (EC2, S3, RDS, IAM)  
-**Systems:** Linux, Bash  
-**Core:** Data Structures & Algorithms, OOP  
+**Operating Systems:** Linux (RHEL, Ubuntu)
+
+**Cloud Platforms:** AWS, Microsoft Azure
+
+**Automation:** Red Hat Ansible Automation Platform (AAP), Ansible, Shell Scripting (Bash), Python
+
+**Containers & Orchestration:** Docker, Kubernetes, Helm
+
+**Infrastructure as Code:** Terraform
+
+**CI/CD:** Jenkins, GitHub Actions
+
+**Version Control:** Git, GitHub
+
+**Networking:** SSH, DNS, TCP/IP, HTTP/HTTPS, Nginx
+
+**Monitoring:** Splunk
 
 ---
 
-## 📌 Key Projects
+## 📌 Featured Projects
 
-### 🔹 Internal Workflow Automation Platform
-Role-based workflow engine with multi-step approvals using Node.js & PostgreSQL.  
-Includes 10+ REST APIs and a React-based admin dashboard.
-
-### 🔹 API Gateway with Authentication & Rate Limiting
-Centralized API gateway using JWT authentication and Redis-backed rate limiting.  
-Implemented structured logging & validation middleware.
+- 🚀 End-to-End CI/CD Pipeline using Jenkins, Docker & Kubernetes *(Coming Soon)*
+- ☁️ AWS Infrastructure Provisioning using Terraform *(Coming Soon)*
+- ⚙️ Linux Server Automation using Ansible *(Coming Soon)*
+- 📦 Kubernetes Three-Tier Application Deployment *(Coming Soon)*
 
 ---
 
-## 📊 Current Focus
+## 🌱 Currently Learning
 
-- Advanced DSA & problem solving
-- Scalable backend development
-- Performance optimization
+- Docker
+- Kubernetes
+- Terraform
+- Jenkins
+- Ansible Playbook Development
+- GitHub Actions
 
 ---
 
 ## 📫 Connect With Me
 
-LinkedIn: https://linkedin.com/in/swayam-bhajan-3296b131a  
-LeetCode: https://leetcode.com/u/swayam_26010n100/
+- 💼 LinkedIn: www.linkedin.com/in/swayam-bhajan-3296b131a
+- 💻 GitHub: https://github.com/Swayam26010
+- 🧩 LeetCode: https://leetcode.com/u/swayam_26010n100/
 
-
-<!--
-**Swayam26010/Swayam26010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+⭐ *Always learning, automating, and building reliable infrastructure.*
+```
